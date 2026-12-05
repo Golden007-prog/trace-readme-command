@@ -6,11 +6,9 @@ import { join } from 'node:path';
 const skill = 'trace-readme-command';
 const source = join('skills', skill);
 const destinations = [
-  ['Codex', '.agents/skills'],
+  ['Codex, Gemini CLI and Cursor', '.agents/skills'],
   ['Claude Code', '.claude/skills'],
-  ['Antigravity', '.gemini/config/skills'],
-  ['Gemini CLI', '.gemini/skills'],
-  ['Cursor', '.cursor/skills']
+  ['Antigravity', '.gemini/config/skills']
 ];
 
 async function filesIn(directory, prefix = '') {
