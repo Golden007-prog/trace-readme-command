@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "name": "@demo/web",
+  "scripts": {
+    "preview": "example-only",
+    "build": "example-only"
+  }
+}

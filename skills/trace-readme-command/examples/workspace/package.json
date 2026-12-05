@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "name": "demo",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "example-only"
+  }
+}
